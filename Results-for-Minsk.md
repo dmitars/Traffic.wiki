@@ -22,3 +22,14 @@ There are some screenshots with crossroads and traffic jams which are generated 
 
 By varying the number of machines the following results were obtained:
 
+![](https://github.com/dmitars/Traffic/blob/master/img/graphic.png)
+
+A four-minute interval was considered. So we can see, that if number of cars is more then a hundred there are already problems with traffic jams. From sources, described below, we can calculate, that without metro line on this part during rush hour can move more than two hundred cars, so it can be concluded that the traffic scheme was already almost unable to cope with the traffic.
+
+For traffic lights configuration data has been used: https://rep.bntu.by/bitstream/handle/data/23560/Tekhnicheskie_sredstva_organizacii_dorozhnogo_dvizheniya_praktikum.pdf?sequence=6&isAllowed=y
+
+Sources for calculations:
+https://news.tut.by/society/595081.html 
+https://citydog.by/post/zaden_gai/
+https://minsknews.by/posle-stantsii-profsoyuznoy-tonnel-peresechet-svisloch-kakie-slozhnosti-zhdut-metrostroiteley-na-3-y-linii/
+
