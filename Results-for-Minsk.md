@@ -29,9 +29,10 @@ A four-minute interval was considered. So we can see, that if number of cars is 
 For traffic lights configuration data has been used: https://rep.bntu.by/bitstream/handle/data/23560/Tekhnicheskie_sredstva_organizacii_dorozhnogo_dvizheniya_praktikum.pdf
 
 Sources for calculations:
-https://news.tut.by/society/595081.html 
 
-https://citydog.by/post/zaden_gai/
+* https://news.tut.by/society/595081.html 
 
-https://minsknews.by/posle-stantsii-profsoyuznoy-tonnel-peresechet-svisloch-kakie-slozhnosti-zhdut-metrostroiteley-na-3-y-linii/
+* https://citydog.by/post/zaden_gai/
+
+* https://minsknews.by/posle-stantsii-profsoyuznoy-tonnel-peresechet-svisloch-kakie-slozhnosti-zhdut-metrostroiteley-na-3-y-linii/
 
