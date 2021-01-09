@@ -31,8 +31,6 @@ For traffic lights configuration data has been used: https://rep.bntu.by/bitstre
 Sources for calculations:
 
 * https://news.tut.by/society/595081.html 
-
 * https://citydog.by/post/zaden_gai/
-
 * https://minsknews.by/posle-stantsii-profsoyuznoy-tonnel-peresechet-svisloch-kakie-slozhnosti-zhdut-metrostroiteley-na-3-y-linii/
 
