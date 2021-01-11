@@ -4,7 +4,7 @@ We picked this region to analyze the traffic:
 
 After removing secondary roads and buildings the region looks like this (the `.osm` file):
 
-https://github.com/dmitars/Traffic/blob/master/img/osm_map.png
+![](https://github.com/dmitars/Traffic/blob/master/img/osm_map.png)
 
 Here is the corresponding `world.wbt` file:
 
